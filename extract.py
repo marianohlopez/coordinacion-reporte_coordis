@@ -12,6 +12,7 @@ def extract_coordis(cursor):
     WHERE 
       p.prestacion_estado = 1
       AND p.prestacion_coordi IS NOT NULL
+      AND c.persona_estado = 1
       AND p.prestacion_coordi != 14
   """
   cursor.execute(query) 
